@@ -1,0 +1,15 @@
+# build artifacts
+*.o
+*.a
+test_all
+demo
+
+# editor / OS noise
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# debug
+*.dSYM/
+
